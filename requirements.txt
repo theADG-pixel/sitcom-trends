@@ -1,0 +1,4 @@
+pytrends
+pandas
+plotly
+streamlit
